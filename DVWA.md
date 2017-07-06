@@ -82,6 +82,21 @@ Debemos configurar los parámetros que aparecen marcados en rojo para continuar:
 
 Iniciamos con PHP function allow_url_include: 
 
+Editar el archivo de configuración de php
 
+`nano /etc/php5/apache2/php.ini`
 
+Buscar la línea donde está el parámetro allow_url_include y cambiar el valor Off por On, guardar los cambios y salir del archivo:
 
+![](https://dvirus.training/wp-content/uploads/2017/07/Selección_594.png)
+
+Reiniciar el servicio de apache
+
+`/etc/init.d/apache2 restart`
+
+Validar que el punto marcado en rojo esté en color verde y continuar la instalación
+
+![](https://dvirus.training/wp-content/uploads/2017/07/Selección_595.png)
+
+Si todo va bien nos debe redirigir al sitio de autenticación, ingresamos con admin/password
+![](https://dvirus.training/wp-content/uploads/2017/07/Selección_596.png)
